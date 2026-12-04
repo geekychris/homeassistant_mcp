@@ -135,7 +135,7 @@ mvn spring-boot:run
 File: `mcp-server/src/main/resources/application.properties`
 ```properties
 homeassistant.base-url=http://homeassistant.local:8123
-homeassistant.access-token=your-token
+homeassistant.access-token=${HOMEASSISTANT_ACCESS_TOKEN}
 
 spring.main.web-application-type=none  # No HTTP server
 spring.main.banner-mode=off
@@ -147,7 +147,7 @@ File: `spring-service/src/main/resources/application.properties`
 server.port=8080  # HTTP server port
 
 homeassistant.base-url=http://homeassistant.local:8123
-homeassistant.access-token=your-token
+homeassistant.access-token=${HOMEASSISTANT_ACCESS_TOKEN}
 
 spring.ai.ollama.base-url=http://localhost:11434
 spring.ai.ollama.chat.options.model=llama3.2
