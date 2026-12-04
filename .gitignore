@@ -2,3 +2,5 @@
 *.local
 secrets/
 target/
+__pycache__/
+*.pyc
