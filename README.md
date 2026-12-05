@@ -56,19 +56,16 @@ homeassistant-mcp/
 ## Configuration
 
 ### Home Assistant Access Token
-The projects are pre-configured with your Home Assistant access token. To change it:
+No token is stored in the repository. Both the MCP server and the Spring service read it from the
+`HOMEASSISTANT_ACCESS_TOKEN` environment variable (required, no default) and refuse to start,
+with a clear error, if it is unset or blank.
 
-**MCP Server**: Edit `mcp-server/src/main/java/com/homeassistant/mcp/HomeAssistantMcpServer.java` or set environment variable:
 ```bash
-export HA_ACCESS_TOKEN="your-token-here"
-export HA_BASE_URL="http://homeassistant.local:8123"
+export HOMEASSISTANT_ACCESS_TOKEN="your-long-lived-access-token"   # see .env.example
 ```
 
-**Spring Service**: Edit `spring-service/src/main/resources/application.properties`:
-```properties
-homeassistant.base-url=http://homeassistant.local:8123
-homeassistant.access-token=your-token-here
-```
+Create a long-lived token in Home Assistant under Profile > Security. If you keep a local `.env`
+file, it is gitignored; never commit real values.
 
 ### Ollama Configuration
 Configure Ollama settings in `spring-service/src/main/resources/application.properties`:

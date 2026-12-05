@@ -119,7 +119,7 @@ Add to your Claude Desktop config (`~/Library/Application Support/Claude/claude_
       "args": ["-jar", "/path/to/homeassistant-mcp-server-1.0.0.jar"],
       "env": {
         "HA_BASE_URL": "http://homeassistant.local:8123",
-        "HA_ACCESS_TOKEN": "your-token-here"
+        "HOMEASSISTANT_ACCESS_TOKEN": "your-token-here"
       }
     }
   }
@@ -135,7 +135,7 @@ Add to your Claude Desktop config (`~/Library/Application Support/Claude/claude_
 **MCP Server**: Set environment variables:
 ```bash
 export HA_BASE_URL="http://your-homeassistant:8123"
-export HA_ACCESS_TOKEN="your-token-here"
+export HOMEASSISTANT_ACCESS_TOKEN="your-token-here"
 ```
 
 ### Change Ollama Model
