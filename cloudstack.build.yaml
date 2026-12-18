@@ -1,0 +1,8 @@
+# Jenkins pr-check definition (see cloud-stack docs/JENKINS_INTEGRATION.md).
+# Checks only what exists in this repo: the Python token guard test and a
+# Maven compile of both Java modules. There are no JS/TS projects or Java tests.
+steps:
+  - name: no-hardcoded-token
+    run: python3 -m unittest tests.test_no_hardcoded_token
+  - name: java-compile
+    run: mvn -B -ntp test-compile
