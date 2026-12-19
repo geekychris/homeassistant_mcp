@@ -99,7 +99,7 @@ public class AiChatService {
                         
                         PREFER specific functions over callService. Use turnOnOff for simple on/off, controlDimmableLight for brightness.
                         """)
-                    .defaultFunctions("queryDevices", "getState", "turnOnOff", "controlDimmableLight",
+                    .defaultToolNames("queryDevices", "getState", "turnOnOff", "controlDimmableLight",
                                     "setThermostat", "controlMediaPlayer", "callService", "getServices")
                     .build();
                 
