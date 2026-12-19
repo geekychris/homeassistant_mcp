@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Dec 19 02:21:02 UTC 2026
+netty-transport-native-kqueue-4.1.119.Final-osx-aarch_64.jar>central=
+netty-transport-native-kqueue-4.1.119.Final-osx-x86_64.jar>central=
+netty-transport-native-kqueue-4.1.119.Final.pom>central=
